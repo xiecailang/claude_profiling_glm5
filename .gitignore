@@ -1,0 +1,31 @@
+# Output and logs
+output/
+
+# Repositories
+repos/
+
+# Downloaded tasks
+tasks/
+
+# Config with sensitive info
+config/settings.json
+
+# Claude settings
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
